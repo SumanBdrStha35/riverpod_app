@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 // Here we have learn how to use riverpod with provider and consumer widget.
 // we have created a provider that returns a string value. we can use this provider to read the value in any widget.
@@ -8,9 +8,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 // we have also created a consumer widget for stateless widget that reads the value from the provider and displays it in the UI.
 
 // to read value
-final helo = Provider<String>((ref) => "Hello, World!");
-final helo2 = Provider<int>((ref) => 42);
-
+final helo = Provider<String>((ref) => "Hell00, Suman!");
+final helo2 = Provider<int>((ref) => 32);
 
 // for satefulwidget
 // here we use ConsumerStatefulWidget instead of StatefulWidget to read the provider value in the state class
@@ -20,7 +19,7 @@ class MyHomePage extends ConsumerStatefulWidget {
 
   final String title;
 
-// here we override the createState method to return a ConsumerState instead of a State
+  // here we override the createState method to return a ConsumerState instead of a State
   @override
   ConsumerState<MyHomePage> createState() => _MyHomePageState();
 }
